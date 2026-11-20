@@ -4,7 +4,7 @@
   },
   "placements": {},
   "schematic_projects_manager": {},
-  "operation_mode": "AREA_SELECTION",
+  "operation_mode": "REBUILD",
   "render_range": {
     "mode": "ALL",
     "axis": "Y",
@@ -22,14 +22,14 @@
     "boxes": [
       {
         "pos1": [
-          -1283,
+          -1317,
           63,
-          647
+          687
         ],
         "pos2": [
-          -1283,
+          -1317,
           63,
-          647
+          687
         ],
         "name": "Unnamed"
       }

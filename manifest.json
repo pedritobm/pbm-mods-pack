@@ -1,9 +1,9 @@
 {
   "pack": "PBM Mods",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "minecraft": "1.21.1",
   "loader": "fabric",
-  "generatedAt": "2026-11-13T21:18:32Z",
+  "generatedAt": "2026-11-20T22:24:13Z",
   "syncRoots": [
     ".minecraft/mods"
   ],
@@ -35,6 +35,13 @@
       "sha256": "e7dfea16dc83c97df01a12fabbd1216359c0cd0ea42f9999b6e97c584963e980",
       "size": 754,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/CustomSkinLoader/LocalSkin/capes/d1sthym.png"
+    },
+    {
+      "path": ".minecraft/CustomSkinLoader/LocalSkin/skins/Frannooo.png",
+      "mode": "sync",
+      "sha256": "6fb45b71aca733539e525bab7a776fa5d99a59d87b44eca01dce787fd78b7b09",
+      "size": 1418,
+      "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/CustomSkinLoader/LocalSkin/skins/Frannooo.png"
     },
     {
       "path": ".minecraft/CustomSkinLoader/LocalSkin/skins/Marcocho.png",
@@ -333,7 +340,7 @@
     {
       "path": ".minecraft/config/fabric/indigo-renderer.properties",
       "mode": "add-if-missing",
-      "sha256": "e114b297218d9c7f13095b3fea5948eb2d00b41d01bab5234e24fc9b4658ea5c",
+      "sha256": "d25d77882e179f6c1297afa9787679bbf155f83bce8415b485952c55d31324e7",
       "size": 290,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/fabric/indigo-renderer.properties"
     },
@@ -578,22 +585,22 @@
     {
       "path": ".minecraft/config/litematica.json",
       "mode": "add-if-missing",
-      "sha256": "7cdd85aec2ce762edefb379abd9a30cec21be8f8b359eadd496c66524ce76cf3",
-      "size": 10702,
+      "sha256": "b79e43be2ec9b7610d2630781e55edb0fcd5721e20d2f9b43055cc5af7db881f",
+      "size": 10703,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/litematica.json"
     },
     {
       "path": ".minecraft/config/litematica/litematica_sv24.minehost.com.ar_25425.json",
       "mode": "add-if-missing",
-      "sha256": "c5084e511824ed9f2f38764243b970bd4c7d1047c5fa450b4f4e1c6a2cf9622e",
+      "sha256": "d5a78ff80d793e442d71268a5908350898a95435405d70c3e51afb863c545b05",
       "size": 95,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/litematica/litematica_sv24.minehost.com.ar_25425.json"
     },
     {
       "path": ".minecraft/config/litematica/litematica_sv24.minehost.com.ar_25425_dim_minecraft_overworld.json",
       "mode": "add-if-missing",
-      "sha256": "a90cb052ba677ca8056a5ed9d9813d5242291f049efb3d3615711ae4f7e21370",
-      "size": 767,
+      "sha256": "b2bb1909649dbd443a774d9a78b8141589d7f58f649f36f721ebb5eec0a4befc",
+      "size": 760,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/litematica/litematica_sv24.minehost.com.ar_25425_dim_minecraft_overworld.json"
     },
     {
@@ -613,8 +620,8 @@
     {
       "path": ".minecraft/config/malilib.json",
       "mode": "add-if-missing",
-      "sha256": "d375c3c93c77e4b9b871477009c2ab6a3564470e839597ee2cf5a0a5218eb9e0",
-      "size": 675,
+      "sha256": "f02abf66469e57766e6f5a3e459e775c97e2a4824c386c37c2266425f596f726",
+      "size": 672,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/malilib.json"
     },
     {
@@ -634,8 +641,8 @@
     {
       "path": ".minecraft/config/modernfix-mixins.properties",
       "mode": "add-if-missing",
-      "sha256": "6225005d3bbcf20351755506467430bb8ee021225ad461566eb32efa6a3a390a",
-      "size": 4106,
+      "sha256": "feff42c7ba165a63b36b5d81032ae8ab449bc85b8bbc1b23dd985a07e49d6185",
+      "size": 4125,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/modernfix-mixins.properties"
     },
     {
@@ -662,14 +669,14 @@
     {
       "path": ".minecraft/config/naturalist-client.properties",
       "mode": "add-if-missing",
-      "sha256": "360dea971e204c680140012a63e43e4e199009b0af17b627a256f63d75b9ba97",
+      "sha256": "075a85fcb8488994271fa6927245af6f866b383b40e2591111c3331f87b192eb",
       "size": 82,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/naturalist-client.properties"
     },
     {
       "path": ".minecraft/config/naturalist-server.properties",
       "mode": "add-if-missing",
-      "sha256": "0583e27669e07af37a0e7ca58d1eceff82b56ebd41e8bb928fc5be27e5daf198",
+      "sha256": "316f8486cf0ce954888065f36c546bab30bbeed52ae66c9200dd7d484e8d39a8",
       "size": 1306,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/naturalist-server.properties"
     },
@@ -767,7 +774,7 @@
     {
       "path": ".minecraft/config/scalablelux.properties",
       "mode": "add-if-missing",
-      "sha256": "80257e64c610d59b4a4a887d1afd922dcfd863cf271ff61331d4aa78a47689aa",
+      "sha256": "947d41b12ea80b2fdf8cc7b9a61de77b3358579f8207b0694ea16b775ef91ba9",
       "size": 84,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/scalablelux.properties"
     },
@@ -1001,6 +1008,13 @@
       "sha256": "9bbd31e9a85fa209e32498bee44c70a892e8d401cef05ebe857ad5f795e0a7c8",
       "size": 11427,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/supplementaries-common.json"
+    },
+    {
+      "path": ".minecraft/config/threadtweak.json",
+      "mode": "add-if-missing",
+      "sha256": "1361b271e26744966b67253b87a81c67e737a91ea893533e51171dcd3e804a71",
+      "size": 176,
+      "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/threadtweak.json"
     },
     {
       "path": ".minecraft/config/transition.json",
