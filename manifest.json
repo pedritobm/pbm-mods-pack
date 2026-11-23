@@ -1,9 +1,9 @@
 {
   "pack": "PBM Mods",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "minecraft": "1.21.1",
   "loader": "fabric",
-  "generatedAt": "2026-11-20T22:24:13Z",
+  "generatedAt": "2026-11-23T15:19:24Z",
   "syncRoots": [
     ".minecraft/mods"
   ],
@@ -676,8 +676,8 @@
     {
       "path": ".minecraft/config/naturalist-server.properties",
       "mode": "add-if-missing",
-      "sha256": "316f8486cf0ce954888065f36c546bab30bbeed52ae66c9200dd7d484e8d39a8",
-      "size": 1306,
+      "sha256": "2d300e9184abd1c8a1d177d5bd401076a479b4013d86b4ff4dbbd4e4e67d7b03",
+      "size": 1204,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/naturalist-server.properties"
     },
     {
