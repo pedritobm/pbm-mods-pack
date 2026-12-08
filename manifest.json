@@ -1,9 +1,9 @@
 {
   "pack": "PBM Mods",
-  "version": "1.0.35",
+  "version": "1.0.36",
   "minecraft": "1.21.1",
   "loader": "fabric",
-  "generatedAt": "2026-11-23T15:19:24Z",
+  "generatedAt": "2026-12-08T17:35:49Z",
   "syncRoots": [
     ".minecraft/mods"
   ],
@@ -340,7 +340,7 @@
     {
       "path": ".minecraft/config/fabric/indigo-renderer.properties",
       "mode": "add-if-missing",
-      "sha256": "d25d77882e179f6c1297afa9787679bbf155f83bce8415b485952c55d31324e7",
+      "sha256": "d655083047ad1335f55006fca422669904029efb535e11fb0a937790c5bf9c01",
       "size": 290,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/fabric/indigo-renderer.properties"
     },
@@ -669,15 +669,15 @@
     {
       "path": ".minecraft/config/naturalist-client.properties",
       "mode": "add-if-missing",
-      "sha256": "075a85fcb8488994271fa6927245af6f866b383b40e2591111c3331f87b192eb",
+      "sha256": "4d826f3d21017739fcce18dffde314863e5f6dd0869cb87c863e30d4c5dbefa4",
       "size": 82,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/naturalist-client.properties"
     },
     {
       "path": ".minecraft/config/naturalist-server.properties",
       "mode": "add-if-missing",
-      "sha256": "2d300e9184abd1c8a1d177d5bd401076a479b4013d86b4ff4dbbd4e4e67d7b03",
-      "size": 1204,
+      "sha256": "0c6f300a03ed8d65364d1d1f0c4809710eedc54bd51795eb64a693c6aaf02b16",
+      "size": 1258,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/naturalist-server.properties"
     },
     {
@@ -774,7 +774,7 @@
     {
       "path": ".minecraft/config/scalablelux.properties",
       "mode": "add-if-missing",
-      "sha256": "947d41b12ea80b2fdf8cc7b9a61de77b3358579f8207b0694ea16b775ef91ba9",
+      "sha256": "f45186772dee594280fe5e8a243ec26e547d1d4431775dd07393234082ffa743",
       "size": 84,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/scalablelux.properties"
     },
@@ -1782,9 +1782,9 @@
     {
       "path": ".minecraft/mods/oritech_steel_tools-fabric-1.0.0.jar",
       "mode": "sync",
-      "sha256": "689436901440670e66d853b710da32c1eec5daae000b96fdec087817c35c7396",
-      "size": 25892,
-      "url": "https://cdn.modrinth.com/data/lYiulGnT/versions/b3KldfTC/oritech_steel_tools-fabric-1.0.0.jar"
+      "sha256": "3666c5bba15d990f94d7af6b406a98874425a15798c62155a68d5c4aa9c6bc19",
+      "size": 24731,
+      "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/mods/oritech_steel_tools-fabric-1.0.0.jar"
     },
     {
       "path": ".minecraft/mods/oritechnical-1.0.0.jar",
