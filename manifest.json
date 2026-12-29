@@ -1,9 +1,9 @@
 {
   "pack": "PBM Mods",
-  "version": "1.0.36",
+  "version": "1.0.37",
   "minecraft": "1.21.1",
   "loader": "fabric",
-  "generatedAt": "2026-12-08T17:35:49Z",
+  "generatedAt": "2026-12-29T04:42:13Z",
   "syncRoots": [
     ".minecraft/mods"
   ],
@@ -340,7 +340,7 @@
     {
       "path": ".minecraft/config/fabric/indigo-renderer.properties",
       "mode": "add-if-missing",
-      "sha256": "d655083047ad1335f55006fca422669904029efb535e11fb0a937790c5bf9c01",
+      "sha256": "3d3789a48dda2e65603a9a7e06b4fa5922c09b9f29b5254eb4cdcf68a0b2fd7c",
       "size": 290,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/fabric/indigo-renderer.properties"
     },
@@ -669,14 +669,14 @@
     {
       "path": ".minecraft/config/naturalist-client.properties",
       "mode": "add-if-missing",
-      "sha256": "4d826f3d21017739fcce18dffde314863e5f6dd0869cb87c863e30d4c5dbefa4",
+      "sha256": "42f0b794c2a95ba6ad700eec6da28d6982c4a2e534990862836b7f49f2890343",
       "size": 82,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/naturalist-client.properties"
     },
     {
       "path": ".minecraft/config/naturalist-server.properties",
       "mode": "add-if-missing",
-      "sha256": "0c6f300a03ed8d65364d1d1f0c4809710eedc54bd51795eb64a693c6aaf02b16",
+      "sha256": "aa9cd7c01f0d0e5918e3641154b336831c09caf1c948a7f1de189cef10ca3bcf",
       "size": 1258,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/naturalist-server.properties"
     },
@@ -774,7 +774,7 @@
     {
       "path": ".minecraft/config/scalablelux.properties",
       "mode": "add-if-missing",
-      "sha256": "f45186772dee594280fe5e8a243ec26e547d1d4431775dd07393234082ffa743",
+      "sha256": "5a957930cba19629e3ad63bd0bd24906be7eae30e423e2de839fcfa87e2acf5a",
       "size": 84,
       "url": "https://raw.githubusercontent.com/pedritobm/pbm-mods-pack/main/files/.minecraft/config/scalablelux.properties"
     },
@@ -1136,6 +1136,13 @@
       "url": "https://cdn.modrinth.com/data/fM515JnW/versions/54u7eI2t/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar"
     },
     {
+      "path": ".minecraft/mods/BOMD-1.10.2-1.21.1.jar",
+      "mode": "sync",
+      "sha256": "0bacd6867ef89c92307dd811ec6a5584e987ef367ab90a89c9ca2f6901fe5e97",
+      "size": 2679483,
+      "url": "https://cdn.modrinth.com/data/du3UfiLL/versions/aSCbUUL1/BOMD-1.10.2-1.21.1.jar"
+    },
+    {
       "path": ".minecraft/mods/BadOptimizations-2.4.1-1.21.1.jar",
       "mode": "sync",
       "sha256": "22e2467892d3706f43d1cf2aa637785bb8601c20b0098a82ab956e6a8fc4d2ba",
@@ -1227,6 +1234,13 @@
       "url": "https://cdn.modrinth.com/data/rsRuYhVp/versions/pXMx4wHc/KeepTheResourcePack-1.20.3-1.0.jar"
     },
     {
+      "path": ".minecraft/mods/MutantMonsters-v21.1.1-1.21.1-Fabric.jar",
+      "mode": "sync",
+      "sha256": "415316ecde31b6fa81204225615d460fe6fa76ee6c4f583ed28ff814326b233b",
+      "size": 1318293,
+      "url": "https://cdn.modrinth.com/data/derP0ten/versions/2Sdb5JWj/MutantMonsters-v21.1.1-1.21.1-Fabric.jar"
+    },
+    {
       "path": ".minecraft/mods/OritechBlackHoleDislocator-Fabric-1.21.1-0.0.2.jar",
       "mode": "sync",
       "sha256": "4b998ef7a702bd308302a21ff7d85c72f19a5c11e4fa3172499fe50f72e7f359",
@@ -1297,6 +1311,13 @@
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar"
     },
     {
+      "path": ".minecraft/mods/aquamirae-fabric-1.21.1-7.2.13.jar",
+      "mode": "sync",
+      "sha256": "00e9034428f5f12b0b1cf0efdaacb71b465a1a2cb05bdf4b9fa1304a8a84a48a",
+      "size": 26110551,
+      "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/DkxnNHlJ/aquamirae-fabric-1.21.1-7.2.13.jar"
+    },
+    {
       "path": ".minecraft/mods/architectury-13.0.11-fabric.jar",
       "mode": "sync",
       "sha256": "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
@@ -1309,6 +1330,13 @@
       "sha256": "e17aad84c690ac4e46300a4180b3ae4077ffa4f526dbc82d117afbbff4ee83e4",
       "size": 88425,
       "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/JfyYsWKP/athena-fabric-1.21.1-4.0.6.jar"
+    },
+    {
+      "path": ".minecraft/mods/attributefix-fabric-1.21.1-21.1.3.jar",
+      "mode": "sync",
+      "sha256": "eb7a22da2eb35370c41545b8bfa3c562cf161647254d2e1527b8305ccf67bf07",
+      "size": 21590,
+      "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/XwbErf6s/attributefix-fabric-1.21.1-21.1.3.jar"
     },
     {
       "path": ".minecraft/mods/aviator_dreams_reloaded-fabric-1.2.8+1.21.1.jar",
@@ -1344,6 +1372,13 @@
       "sha256": "0aa803cc2c2a5162c4b3e0192028f91db5666471e87bca15af7d7d4f36588a3d",
       "size": 1057860,
       "url": "https://cdn.modrinth.com/data/BdKIyOLe/versions/2fKkBn4m/boatiview-fabric-0.0.6-1.21.1.jar"
+    },
+    {
+      "path": ".minecraft/mods/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "mode": "sync",
+      "sha256": "df2dd3a3e75f2dbf56baf9bdb6cc0007f9c0efb0f2b2067f047ddf98ea1b49d8",
+      "size": 330355,
+      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/kpkjWpa5/bookshelf-fabric-1.21.1-21.1.81.jar"
     },
     {
       "path": ".minecraft/mods/cardinal-components-api-6.1.3.jar",
@@ -1451,6 +1486,13 @@
       "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar"
     },
     {
+      "path": ".minecraft/mods/edf-remastered-5.0.2.jar",
+      "mode": "sync",
+      "sha256": "e5c045ba50c4f7dd6e1e0b7f08848aecd80e26845527065f5adfd5f2eae9e0b4",
+      "size": 6841557,
+      "url": "https://cdn.modrinth.com/data/HQsBdHGd/versions/5OYoqItD/edf-remastered-5.0.2.jar"
+    },
+    {
       "path": ".minecraft/mods/eg_particle_interactions-0.4.1-patch.1-fabric-mc1.21.1.jar",
       "mode": "sync",
       "sha256": "99af60cc172524427d83c2d063973818c37d03b8319ec838ae1cb68b6e2fc64a",
@@ -1554,6 +1596,13 @@
       "sha256": "32e00702f5f08622a1e6d02686c60ebddf1e4381b71087887a7a3a201f4138bd",
       "size": 115043,
       "url": "https://cdn.modrinth.com/data/blWBX5n1/versions/G95MOUIu/forcecloseloadingscreen-2.2.3.jar"
+    },
+    {
+      "path": ".minecraft/mods/fragmentum-5.6.0+1.21.1-fabric.jar",
+      "mode": "sync",
+      "sha256": "4337a02dcc89bc5562146fe68e3ba7304f3e61758f910a756c10cafd66fe997a",
+      "size": 10030116,
+      "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/Ua27Rp88/fragmentum-5.6.0%2B1.21.1-fabric.jar"
     },
     {
       "path": ".minecraft/mods/freecam-fabric-1.3.0+mc1.21.jar",
@@ -1666,6 +1715,13 @@
       "sha256": "3c4c8b165be3d7e2144135b45f1e77ccd8f0d63010b09b86864f4aa889560817",
       "size": 1323964,
       "url": "https://cdn.modrinth.com/data/hAnl9nbm/versions/hOnFlY7P/knightlib-fabric-1.21.1-2.0.5.jar"
+    },
+    {
+      "path": ".minecraft/mods/knightquest-fabric-1.21.1-1.10.0.jar",
+      "mode": "sync",
+      "sha256": "11e2aa1ec9712fe7282ada3ccfd9795de4d1d32d83619da1c116ebcd34266426",
+      "size": 5203927,
+      "url": "https://cdn.modrinth.com/data/VEOQ4Jz4/versions/bZKGVZ9x/knightquest-fabric-1.21.1-1.10.0.jar"
     },
     {
       "path": ".minecraft/mods/krypton-0.2.8.jar",
@@ -1829,11 +1885,25 @@
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar"
     },
     {
+      "path": ".minecraft/mods/prickle-fabric-1.21.1-21.1.11.jar",
+      "mode": "sync",
+      "sha256": "d6d639078aecb72770f287d8253e4634114e2536ac9a2ad6ec5f442eb27dd07f",
+      "size": 87229,
+      "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/Ef7P6Rb7/prickle-fabric-1.21.1-21.1.11.jar"
+    },
+    {
       "path": ".minecraft/mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
       "mode": "sync",
       "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
       "size": 1507756,
       "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/IV6k1yRp/puzzleslib-v21.1.66-mc1.21.1%2Bfabric.jar"
+    },
+    {
+      "path": ".minecraft/mods/ranged_weapon_api-fabric-3.0.0+1.21.1.jar",
+      "mode": "sync",
+      "sha256": "b3c3ff65dcaf0d36b02dc6c8935a58f437f47b2df3d3d888e9a453568c78b01a",
+      "size": 159428,
+      "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/D23XVjUe/ranged_weapon_api-fabric-3.0.0%2B1.21.1.jar"
     },
     {
       "path": ".minecraft/mods/reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar",
@@ -1939,6 +2009,13 @@
       "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
       "size": 1574609,
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar"
+    },
+    {
+      "path": ".minecraft/mods/soulslike-weaponry-1.4.8-1.21.1-fabric.jar",
+      "mode": "sync",
+      "sha256": "61eec7c218541b183bdcb95ee8fe76ea8404f6162e1aea4c59d4213bcf0d4cc2",
+      "size": 54447392,
+      "url": "https://cdn.modrinth.com/data/oX6SohLj/versions/pugWsECf/soulslike-weaponry-1.4.8-1.21.1-fabric.jar"
     },
     {
       "path": ".minecraft/mods/sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
